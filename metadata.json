@@ -1,0 +1,6 @@
+{
+  "name": "MoodSpace",
+  "description": "A dark futuristic social app to share genuine feelings, audio thoughts, connect in late-night community lounges, and analyze your mood trends with AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
